@@ -1,0 +1,16 @@
+{
+  "name": "whatsapp-phone-number-scraper-master",
+  "version": "1.0.0",
+  "description": "This is a scrip that you can paste in the web.whatsapp.com and can scrape all the phone numbers of members in any whatsapp group.",
+  "main": "merge.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@prisma/client": "^5.22.0",
+    "prisma": "^5.22.0"
+  }
+}

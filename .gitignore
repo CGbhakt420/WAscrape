@@ -1,0 +1,7 @@
+node_modules
+.env
+/generated/prisma
+node_modules/
+*.db
+dev.db
+contacts.db

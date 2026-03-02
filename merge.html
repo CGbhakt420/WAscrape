@@ -1,0 +1,29 @@
+<input type="file" id="files" multiple />
+
+<script>
+document.getElementById("files").addEventListener("change", async (e) => {
+  const allNumbers = new Set();
+
+  for (const file of e.target.files) {
+    const text = await file.text();
+
+    text.split("\n").forEach(num => {
+      const clean = num.replace(/\D/g, "");
+      if (clean) allNumbers.add(clean);
+    });
+  }
+
+  console.log("Unique numbers:", allNumbers.size);
+
+  // download merged file
+  const blob = new Blob(
+    [[...allNumbers].join("\n")],
+    { type: "text/plain" }
+  );
+
+  const link = document.createElement("a");
+  link.href = URL.createObjectURL(blob);
+  link.download = "merged_unique_numbers.txt";
+  link.click();
+});
+</script>
